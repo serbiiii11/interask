@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+
+**/vendor/
+
+*.log
+/interask/uploads/*
+!/interask/uploads/interask.png
